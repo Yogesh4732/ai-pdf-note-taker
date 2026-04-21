@@ -128,7 +128,7 @@ Version control:
 
 # 📂 GitHub Repository
 
-[https://github.com/HarshitJain1924/ai-pdf-note-taker](https://github.com/HarshitJain1924/ai-pdf-note-taker)
+[https://github.com/HarshitJain1924/ai-pdf-note-taker](https://github.com/Yogesh4732/ai-pdf-note-taker)
 
 Includes:
 
